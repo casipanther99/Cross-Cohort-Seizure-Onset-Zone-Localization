@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "Please cite this work when using the software or results."
+type: software
+title: "Selective Adaptation of a Shared Graph Model for Cross-Cohort Seizure-Onset-Zone Localization"
+authors:
+  - family-names: Pan
+    given-names: Baizhou
+  - family-names: Li
+    given-names: Hengjiang
+  - family-names: Looti
+    given-names: Alain Zingraff Lekoubou
+  - family-names: Geronimo
+    given-names: Andrew
+  - family-names: Gluckman
+    given-names: Bruce
+  - family-names: Sun
+    given-names: Xiaoxiao
+references:
+  - type: conference-paper
+    title: "Graph Priors Improve Seizure Onset Zone Identification in a Graph Convolutional Network of StereoEEG"
+    authors:
+      - family-names: Pan
+        given-names: Baizhou
+      - family-names: Sun
+        given-names: Xiaoxiao
+      - family-names: Looti
+        given-names: Alain Zingraff Lekoubou
+      - family-names: Geronimo
+        given-names: Andrew
+    collection-title: "AIiH 2026"
+    notes: "Lecture Notes in Computer Science"
+    publisher:
+      name: "Springer Nature Switzerland"
+      city: Cham
+    year: 2026
+    start: 79
+    end: 93
+    doi: 10.1007/978-3-032-35387-0_6

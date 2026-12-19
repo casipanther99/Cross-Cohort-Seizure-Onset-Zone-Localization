@@ -1,0 +1,16 @@
+dataset,lobe,count,n_patients
+D1,MTL,24,48
+D1,LatTemp,15,48
+D1,Frontal,5,48
+D1,Ins/Cing,1,48
+D1,Par/Cen/Occ,3,48
+D2,MTL,3,15
+D2,LatTemp,6,15
+D2,Frontal,1,15
+D2,Ins/Cing,1,15
+D2,Par/Cen/Occ,4,15
+D3,MTL,1,12
+D3,LatTemp,1,12
+D3,Frontal,4,12
+D3,Ins/Cing,6,12
+D3,Par/Cen/Occ,0,12

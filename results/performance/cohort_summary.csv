@@ -1,0 +1,4 @@
+dataset,patients,evaluable_patients,soz_positive_patients,channels,soz_channels,covered_rois
+D1,154,31,48,2414,246,40
+D2,18,15,15,1298,130,39
+D3,17,12,12,537,49,36

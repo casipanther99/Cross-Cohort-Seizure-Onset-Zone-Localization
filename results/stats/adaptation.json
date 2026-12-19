@@ -1,0 +1,217 @@
+{
+  "D2": {
+    "n": 180,
+    "tensors": {
+      "W1.bias": {
+        "median": 0.0,
+        "changed": 6,
+        "n": 180
+      },
+      "W1.weight": {
+        "median": 0.0,
+        "changed": 48,
+        "n": 180
+      },
+      "W2.bias": {
+        "median": 0.0,
+        "changed": 5,
+        "n": 180
+      },
+      "W2.weight": {
+        "median": 0.0,
+        "changed": 5,
+        "n": 180
+      },
+      "classifier.0.bias": {
+        "median": 0.0,
+        "changed": 7,
+        "n": 180
+      },
+      "classifier.0.weight": {
+        "median": 0.0,
+        "changed": 7,
+        "n": 180
+      },
+      "classifier.3.bias": {
+        "median": 0.0,
+        "changed": 3,
+        "n": 180
+      },
+      "classifier.3.weight": {
+        "median": 0.0,
+        "changed": 7,
+        "n": 180
+      },
+      "proj.bias": {
+        "median": 0.0,
+        "changed": 3,
+        "n": 180
+      },
+      "proj.weight": {
+        "median": 0.277222116291523,
+        "changed": 170,
+        "n": 180
+      }
+    },
+    "columns": {
+      "relative power 1\u201380 Hz": {
+        "median": 0.0,
+        "changed": 41,
+        "n": 180
+      },
+      "peak frequency": {
+        "median": 0.0,
+        "changed": 15,
+        "n": 180
+      },
+      "spectral entropy": {
+        "median": 0.6875554859638214,
+        "changed": 151,
+        "n": 180
+      },
+      "spectral centroid": {
+        "median": 0.0,
+        "changed": 9,
+        "n": 180
+      },
+      "spectral bandwidth": {
+        "median": 0.0,
+        "changed": 35,
+        "n": 180
+      },
+      "Hjorth activity": {
+        "median": 0.0,
+        "changed": 46,
+        "n": 180
+      },
+      "Hjorth mobility": {
+        "median": 0.0,
+        "changed": 46,
+        "n": 180
+      },
+      "zero-crossing rate": {
+        "median": 0.0,
+        "changed": 47,
+        "n": 180
+      }
+    },
+    "blocks": {
+      "P only": 125,
+      "P + graph": 45,
+      "head only": 7,
+      "graph without P": 3
+    },
+    "inner_graph_minus_proj": {
+      "median": -0.002567995284459168,
+      "graph_better": 48,
+      "n": 180
+    }
+  },
+  "D3": {
+    "n": 170,
+    "tensors": {
+      "W1.bias": {
+        "median": 0.0,
+        "changed": 7,
+        "n": 170
+      },
+      "W1.weight": {
+        "median": 0.0,
+        "changed": 7,
+        "n": 170
+      },
+      "W2.bias": {
+        "median": 0.0,
+        "changed": 5,
+        "n": 170
+      },
+      "W2.weight": {
+        "median": 0.0,
+        "changed": 5,
+        "n": 170
+      },
+      "classifier.0.bias": {
+        "median": 0.0,
+        "changed": 5,
+        "n": 170
+      },
+      "classifier.0.weight": {
+        "median": 0.0,
+        "changed": 5,
+        "n": 170
+      },
+      "classifier.3.bias": {
+        "median": 0.0,
+        "changed": 3,
+        "n": 170
+      },
+      "classifier.3.weight": {
+        "median": 0.0,
+        "changed": 3,
+        "n": 170
+      },
+      "proj.bias": {
+        "median": 0.0,
+        "changed": 8,
+        "n": 170
+      },
+      "proj.weight": {
+        "median": 1.0219971477985381,
+        "changed": 166,
+        "n": 170
+      }
+    },
+    "columns": {
+      "relative power 1\u201380 Hz": {
+        "median": 1.7335105776786803,
+        "changed": 166,
+        "n": 170
+      },
+      "peak frequency": {
+        "median": 0.0,
+        "changed": 47,
+        "n": 170
+      },
+      "spectral entropy": {
+        "median": 0.0,
+        "changed": 79,
+        "n": 170
+      },
+      "spectral centroid": {
+        "median": 0.0,
+        "changed": 65,
+        "n": 170
+      },
+      "spectral bandwidth": {
+        "median": 1.1852946400642395,
+        "changed": 105,
+        "n": 170
+      },
+      "Hjorth activity": {
+        "median": 0.0,
+        "changed": 21,
+        "n": 170
+      },
+      "Hjorth mobility": {
+        "median": 0.9093116760253905,
+        "changed": 98,
+        "n": 170
+      },
+      "zero-crossing rate": {
+        "median": 1.6928419351577757,
+        "changed": 158,
+        "n": 170
+      }
+    },
+    "blocks": {
+      "P only": 162,
+      "P + graph": 4,
+      "graph without P": 4
+    },
+    "inner_graph_minus_proj": {
+      "median": -0.046918394261617424,
+      "graph_better": 8,
+      "n": 170
+    }
+  }
+}
