@@ -1,0 +1,10 @@
+setting,from_scratch,SF_and_FTall
+Initialization,Random,D1 member weights
+Learning rate,0.001,"[3e-05, 0.0001, 0.0003, 0.001, 0.003]"
+Weight decay,0.0001,0
+Dropout,0.5,0
+Epochs,Up to 100,"[5, 20, 50, 100, 200]"
+Patience,10,None
+Selection,Epoch,Configuration
+D1 validation,Channel AUPRC,—
+Target validation,Patient mean AUPRC,Patient mean AUPRC

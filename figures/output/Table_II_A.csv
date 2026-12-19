@@ -1,0 +1,10 @@
+parameters,selection_rule,masks
+Whole modules,Any 1–4 of 5 modules,30
+Random rows,"W1, W2, P, C1",36
+Random columns,"P_graph, C2",18
+Column blocks of P,P_feat or P_graph,2
+Feature columns of P,Any 1–7 of 8,254
+Input columns of W1,Any 1–8 of 8,255
+Matched W1 and P,One shared feature,8
+SF subtotal,Partial updates,603
+FTall,All 5 modules,1

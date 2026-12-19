@@ -1,0 +1,7 @@
+lobe_group,atlas_labels,rois
+Frontal,Precentral; Frontal_Sup_All; Frontal_Mid_All; Frontal_inf_All; FSM_SMA; FMO_Rect,12
+Insula/cingulate,Insula; Cingulum,4
+Mesial temporal,Amyg_Hipp; ParaHippocampal,4
+Lateral/basal temporal,Temporal_Sup; Temporal_Mid; Temporal_Inf; Fusiform,8
+Parietal/central,Postcentral; Parietal_Sup_Inf; SupraMarginal_Angular; Precuneus_PCL,8
+Occipital,Occipital_Med; Occipital_Lat,4

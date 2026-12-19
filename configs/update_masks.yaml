@@ -1,0 +1,833 @@
+design_rows:
+- id: B_FC
+  family: module_combinations
+  modules:
+  - W1
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 576
+  full: false
+- id: B_SC
+  family: module_combinations
+  modules:
+  - W2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 2080
+  full: false
+- id: B_P
+  family: module_combinations
+  modules:
+  - P
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 1312
+  full: false
+- id: B_H1
+  family: module_combinations
+  modules:
+  - C1
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 1056
+  full: false
+- id: B_H2
+  family: module_combinations
+  modules:
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 66
+  full: false
+- id: B_FC_SC
+  family: module_combinations
+  modules:
+  - W1
+  - W2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 2656
+  full: false
+- id: B_FC_P
+  family: module_combinations
+  modules:
+  - W1
+  - P
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 1888
+  full: false
+- id: B_FC_H1
+  family: module_combinations
+  modules:
+  - W1
+  - C1
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 1632
+  full: false
+- id: B_FC_H2
+  family: module_combinations
+  modules:
+  - W1
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 642
+  full: false
+- id: B_SC_P
+  family: module_combinations
+  modules:
+  - W2
+  - P
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 3392
+  full: false
+- id: B_SC_H1
+  family: module_combinations
+  modules:
+  - W2
+  - C1
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 3136
+  full: false
+- id: B_SC_H2
+  family: module_combinations
+  modules:
+  - W2
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 2146
+  full: false
+- id: B_P_H1
+  family: module_combinations
+  modules:
+  - P
+  - C1
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 2368
+  full: false
+- id: B_P_H2
+  family: module_combinations
+  modules:
+  - P
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 1378
+  full: false
+- id: B_H1_H2
+  family: module_combinations
+  modules:
+  - C1
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 1122
+  full: false
+- id: B_FC_SC_P
+  family: module_combinations
+  modules:
+  - W1
+  - W2
+  - P
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 3968
+  full: false
+- id: B_FC_SC_H1
+  family: module_combinations
+  modules:
+  - W1
+  - W2
+  - C1
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 3712
+  full: false
+- id: B_FC_SC_H2
+  family: module_combinations
+  modules:
+  - W1
+  - W2
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 2722
+  full: false
+- id: B_FC_P_H1
+  family: module_combinations
+  modules:
+  - W1
+  - P
+  - C1
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 2944
+  full: false
+- id: B_FC_P_H2
+  family: module_combinations
+  modules:
+  - W1
+  - P
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 1954
+  full: false
+- id: B_FC_H1_H2
+  family: module_combinations
+  modules:
+  - W1
+  - C1
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 1698
+  full: false
+- id: B_SC_P_H1
+  family: module_combinations
+  modules:
+  - W2
+  - P
+  - C1
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 4448
+  full: false
+- id: B_SC_P_H2
+  family: module_combinations
+  modules:
+  - W2
+  - P
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 3458
+  full: false
+- id: B_SC_H1_H2
+  family: module_combinations
+  modules:
+  - W2
+  - C1
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 3202
+  full: false
+- id: B_P_H1_H2
+  family: module_combinations
+  modules:
+  - P
+  - C1
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 2434
+  full: false
+- id: B_FC_SC_P_H1
+  family: module_combinations
+  modules:
+  - W1
+  - W2
+  - P
+  - C1
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 5024
+  full: false
+- id: B_FC_SC_P_H2
+  family: module_combinations
+  modules:
+  - W1
+  - W2
+  - P
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 4034
+  full: false
+- id: B_FC_SC_H1_H2
+  family: module_combinations
+  modules:
+  - W1
+  - W2
+  - C1
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 3778
+  full: false
+- id: B_FC_P_H1_H2
+  family: module_combinations
+  modules:
+  - W1
+  - P
+  - C1
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 3010
+  full: false
+- id: B_SC_P_H1_H2
+  family: module_combinations
+  modules:
+  - W2
+  - P
+  - C1
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 4514
+  full: false
+- id: B_FC_SC_P_H1_H2
+  family: module_combinations
+  modules:
+  - W1
+  - W2
+  - P
+  - C1
+  - C2
+  rule: all
+  k: 0
+  mask_seed: 0
+  trainable_parameters: 5090
+  full: true
+- id: M_FC_rows_k8_s0
+  family: random_subsets
+  modules:
+  - W1
+  rule: rows
+  k: 8
+  mask_seed: 0
+  trainable_parameters: 72
+  full: false
+- id: M_FC_rows_k8_s1
+  family: random_subsets
+  modules:
+  - W1
+  rule: rows
+  k: 8
+  mask_seed: 1
+  trainable_parameters: 72
+  full: false
+- id: M_FC_rows_k8_s2
+  family: random_subsets
+  modules:
+  - W1
+  rule: rows
+  k: 8
+  mask_seed: 2
+  trainable_parameters: 72
+  full: false
+- id: M_FC_rows_k16_s0
+  family: random_subsets
+  modules:
+  - W1
+  rule: rows
+  k: 16
+  mask_seed: 0
+  trainable_parameters: 144
+  full: false
+- id: M_FC_rows_k16_s1
+  family: random_subsets
+  modules:
+  - W1
+  rule: rows
+  k: 16
+  mask_seed: 1
+  trainable_parameters: 144
+  full: false
+- id: M_FC_rows_k16_s2
+  family: random_subsets
+  modules:
+  - W1
+  rule: rows
+  k: 16
+  mask_seed: 2
+  trainable_parameters: 144
+  full: false
+- id: M_FC_rows_k32_s0
+  family: random_subsets
+  modules:
+  - W1
+  rule: rows
+  k: 32
+  mask_seed: 0
+  trainable_parameters: 288
+  full: false
+- id: M_FC_rows_k32_s1
+  family: random_subsets
+  modules:
+  - W1
+  rule: rows
+  k: 32
+  mask_seed: 1
+  trainable_parameters: 288
+  full: false
+- id: M_FC_rows_k32_s2
+  family: random_subsets
+  modules:
+  - W1
+  rule: rows
+  k: 32
+  mask_seed: 2
+  trainable_parameters: 288
+  full: false
+- id: M_SC_rows_k4_s0
+  family: random_subsets
+  modules:
+  - W2
+  rule: rows
+  k: 4
+  mask_seed: 0
+  trainable_parameters: 260
+  full: false
+- id: M_SC_rows_k4_s1
+  family: random_subsets
+  modules:
+  - W2
+  rule: rows
+  k: 4
+  mask_seed: 1
+  trainable_parameters: 260
+  full: false
+- id: M_SC_rows_k4_s2
+  family: random_subsets
+  modules:
+  - W2
+  rule: rows
+  k: 4
+  mask_seed: 2
+  trainable_parameters: 260
+  full: false
+- id: M_SC_rows_k8_s0
+  family: random_subsets
+  modules:
+  - W2
+  rule: rows
+  k: 8
+  mask_seed: 0
+  trainable_parameters: 520
+  full: false
+- id: M_SC_rows_k8_s1
+  family: random_subsets
+  modules:
+  - W2
+  rule: rows
+  k: 8
+  mask_seed: 1
+  trainable_parameters: 520
+  full: false
+- id: M_SC_rows_k8_s2
+  family: random_subsets
+  modules:
+  - W2
+  rule: rows
+  k: 8
+  mask_seed: 2
+  trainable_parameters: 520
+  full: false
+- id: M_SC_rows_k16_s0
+  family: random_subsets
+  modules:
+  - W2
+  rule: rows
+  k: 16
+  mask_seed: 0
+  trainable_parameters: 1040
+  full: false
+- id: M_SC_rows_k16_s1
+  family: random_subsets
+  modules:
+  - W2
+  rule: rows
+  k: 16
+  mask_seed: 1
+  trainable_parameters: 1040
+  full: false
+- id: M_SC_rows_k16_s2
+  family: random_subsets
+  modules:
+  - W2
+  rule: rows
+  k: 16
+  mask_seed: 2
+  trainable_parameters: 1040
+  full: false
+- id: M_P_rows_k4_s0
+  family: random_subsets
+  modules:
+  - P
+  rule: rows
+  k: 4
+  mask_seed: 0
+  trainable_parameters: 164
+  full: false
+- id: M_P_rows_k4_s1
+  family: random_subsets
+  modules:
+  - P
+  rule: rows
+  k: 4
+  mask_seed: 1
+  trainable_parameters: 164
+  full: false
+- id: M_P_rows_k4_s2
+  family: random_subsets
+  modules:
+  - P
+  rule: rows
+  k: 4
+  mask_seed: 2
+  trainable_parameters: 164
+  full: false
+- id: M_P_rows_k8_s0
+  family: random_subsets
+  modules:
+  - P
+  rule: rows
+  k: 8
+  mask_seed: 0
+  trainable_parameters: 328
+  full: false
+- id: M_P_rows_k8_s1
+  family: random_subsets
+  modules:
+  - P
+  rule: rows
+  k: 8
+  mask_seed: 1
+  trainable_parameters: 328
+  full: false
+- id: M_P_rows_k8_s2
+  family: random_subsets
+  modules:
+  - P
+  rule: rows
+  k: 8
+  mask_seed: 2
+  trainable_parameters: 328
+  full: false
+- id: M_P_rows_k16_s0
+  family: random_subsets
+  modules:
+  - P
+  rule: rows
+  k: 16
+  mask_seed: 0
+  trainable_parameters: 656
+  full: false
+- id: M_P_rows_k16_s1
+  family: random_subsets
+  modules:
+  - P
+  rule: rows
+  k: 16
+  mask_seed: 1
+  trainable_parameters: 656
+  full: false
+- id: M_P_rows_k16_s2
+  family: random_subsets
+  modules:
+  - P
+  rule: rows
+  k: 16
+  mask_seed: 2
+  trainable_parameters: 656
+  full: false
+- id: M_H1_rows_k4_s0
+  family: random_subsets
+  modules:
+  - C1
+  rule: rows
+  k: 4
+  mask_seed: 0
+  trainable_parameters: 132
+  full: false
+- id: M_H1_rows_k4_s1
+  family: random_subsets
+  modules:
+  - C1
+  rule: rows
+  k: 4
+  mask_seed: 1
+  trainable_parameters: 132
+  full: false
+- id: M_H1_rows_k4_s2
+  family: random_subsets
+  modules:
+  - C1
+  rule: rows
+  k: 4
+  mask_seed: 2
+  trainable_parameters: 132
+  full: false
+- id: M_H1_rows_k8_s0
+  family: random_subsets
+  modules:
+  - C1
+  rule: rows
+  k: 8
+  mask_seed: 0
+  trainable_parameters: 264
+  full: false
+- id: M_H1_rows_k8_s1
+  family: random_subsets
+  modules:
+  - C1
+  rule: rows
+  k: 8
+  mask_seed: 1
+  trainable_parameters: 264
+  full: false
+- id: M_H1_rows_k8_s2
+  family: random_subsets
+  modules:
+  - C1
+  rule: rows
+  k: 8
+  mask_seed: 2
+  trainable_parameters: 264
+  full: false
+- id: M_H1_rows_k16_s0
+  family: random_subsets
+  modules:
+  - C1
+  rule: rows
+  k: 16
+  mask_seed: 0
+  trainable_parameters: 528
+  full: false
+- id: M_H1_rows_k16_s1
+  family: random_subsets
+  modules:
+  - C1
+  rule: rows
+  k: 16
+  mask_seed: 1
+  trainable_parameters: 528
+  full: false
+- id: M_H1_rows_k16_s2
+  family: random_subsets
+  modules:
+  - C1
+  rule: rows
+  k: 16
+  mask_seed: 2
+  trainable_parameters: 528
+  full: false
+- id: M_P_graph_columns_k4_s0
+  family: random_subsets
+  modules:
+  - P
+  rule: graph_columns
+  k: 4
+  mask_seed: 0
+  trainable_parameters: 128
+  full: false
+- id: M_P_graph_columns_k4_s1
+  family: random_subsets
+  modules:
+  - P
+  rule: graph_columns
+  k: 4
+  mask_seed: 1
+  trainable_parameters: 128
+  full: false
+- id: M_P_graph_columns_k4_s2
+  family: random_subsets
+  modules:
+  - P
+  rule: graph_columns
+  k: 4
+  mask_seed: 2
+  trainable_parameters: 128
+  full: false
+- id: M_P_graph_columns_k8_s0
+  family: random_subsets
+  modules:
+  - P
+  rule: graph_columns
+  k: 8
+  mask_seed: 0
+  trainable_parameters: 256
+  full: false
+- id: M_P_graph_columns_k8_s1
+  family: random_subsets
+  modules:
+  - P
+  rule: graph_columns
+  k: 8
+  mask_seed: 1
+  trainable_parameters: 256
+  full: false
+- id: M_P_graph_columns_k8_s2
+  family: random_subsets
+  modules:
+  - P
+  rule: graph_columns
+  k: 8
+  mask_seed: 2
+  trainable_parameters: 256
+  full: false
+- id: M_P_graph_columns_k16_s0
+  family: random_subsets
+  modules:
+  - P
+  rule: graph_columns
+  k: 16
+  mask_seed: 0
+  trainable_parameters: 512
+  full: false
+- id: M_P_graph_columns_k16_s1
+  family: random_subsets
+  modules:
+  - P
+  rule: graph_columns
+  k: 16
+  mask_seed: 1
+  trainable_parameters: 512
+  full: false
+- id: M_P_graph_columns_k16_s2
+  family: random_subsets
+  modules:
+  - P
+  rule: graph_columns
+  k: 16
+  mask_seed: 2
+  trainable_parameters: 512
+  full: false
+- id: M_H2_columns_k4_s0
+  family: random_subsets
+  modules:
+  - C2
+  rule: columns
+  k: 4
+  mask_seed: 0
+  trainable_parameters: 8
+  full: false
+- id: M_H2_columns_k4_s1
+  family: random_subsets
+  modules:
+  - C2
+  rule: columns
+  k: 4
+  mask_seed: 1
+  trainable_parameters: 8
+  full: false
+- id: M_H2_columns_k4_s2
+  family: random_subsets
+  modules:
+  - C2
+  rule: columns
+  k: 4
+  mask_seed: 2
+  trainable_parameters: 8
+  full: false
+- id: M_H2_columns_k8_s0
+  family: random_subsets
+  modules:
+  - C2
+  rule: columns
+  k: 8
+  mask_seed: 0
+  trainable_parameters: 16
+  full: false
+- id: M_H2_columns_k8_s1
+  family: random_subsets
+  modules:
+  - C2
+  rule: columns
+  k: 8
+  mask_seed: 1
+  trainable_parameters: 16
+  full: false
+- id: M_H2_columns_k8_s2
+  family: random_subsets
+  modules:
+  - C2
+  rule: columns
+  k: 8
+  mask_seed: 2
+  trainable_parameters: 16
+  full: false
+- id: M_H2_columns_k16_s0
+  family: random_subsets
+  modules:
+  - C2
+  rule: columns
+  k: 16
+  mask_seed: 0
+  trainable_parameters: 32
+  full: false
+- id: M_H2_columns_k16_s1
+  family: random_subsets
+  modules:
+  - C2
+  rule: columns
+  k: 16
+  mask_seed: 1
+  trainable_parameters: 32
+  full: false
+- id: M_H2_columns_k16_s2
+  family: random_subsets
+  modules:
+  - C2
+  rule: columns
+  k: 16
+  mask_seed: 2
+  trainable_parameters: 32
+  full: false
+- id: P_raw_columns
+  family: column_blocks
+  modules:
+  - P
+  rule: feature_block
+  k: 8
+  mask_seed: 0
+  trainable_parameters: 256
+  full: false
+- id: P_graph_columns_all
+  family: column_blocks
+  modules:
+  - P
+  rule: graph_block
+  k: 32
+  mask_seed: 0
+  trainable_parameters: 1024
+  full: false

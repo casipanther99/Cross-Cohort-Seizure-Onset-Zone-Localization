@@ -1,0 +1,25 @@
+members: 5
+lr: 0.001
+weight_decay: 0.0001
+dropout: 0.5
+max_epochs: 100
+patience: 10
+P0:
+  source_folds: checkpoints/source_fixed.pt
+RF_S:
+  seed: 9001
+  groups_seed: 42
+RF:
+  n_estimators: 500
+  max_depth:
+  - 2
+  - 4
+  - 8
+  - null
+  min_samples_leaf:
+  - 20
+  - 5
+  - 1
+  max_features:
+  - sqrt
+  - 0.5
